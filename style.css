@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* background bintang */
+.stars {
+    width: 100%;
+    height: 100%;
+    background: url('https://i.imgur.com/8bKQX6T.png');
+    position: fixed;
+    top: 0;
+    left: 0;
+    animation: moveStars 80s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveStars {
+    from {background-position: 0 0;}
+    to {background-position: 10000px 5000px;}
+}
+
+.container {
+    padding: 80px 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.typing {
+    font-size: 24px;
+    min-height: 60px;
+    margin-bottom: 30px;
+}
+
+/* TEXT */
+p {
+    opacity: 0;
+    transition: 1s;
+    line-height: 1.8;
+}
+
+.show {
+    opacity: 1;
+}
+
+/* BUTTON */
+button {
+    margin-top: 40px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* NEXT SECTION */
+#next {
+    display: none;
+    opacity: 0;
+    transition: 1s;
+    margin-top: 60px;
+}
+
+#next.show {
+    display: block;
+    opacity: 1;
+}
+
+/* divider */
+.divider {
+    margin: 40px auto;
+    width: 60px;
+    height: 2px;
+    background: white;
+    opacity: 0.3;
+}
+
+/* quote */
+.quote {
+    margin-top: 30px;
+    opacity: 0.7;
+    font-style: italic;
+}
+
+/* nama */
+#from {
+    margin-top: 40px;
+    opacity: 0;
+    transition: 1s;
+}
+
+/* warm mode */
+.warm {
+    background: linear-gradient(to bottom, #1a1a1a, #3a2d2d, #ff9a9e);
+}
